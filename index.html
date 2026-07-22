@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Murphy Jones Law | Professional License Defense &amp; Civil Litigation</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Google Fonts: Inter &amp; Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+    <style>
+        /* ---------- Reset &amp; Base ---------- */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #b8944b;
+            --gold-light: #d4b06a;
+            --gold-dark: #9a7a3a;
+            --navy: #1a2a3a;
+            --navy-light: #2c4058;
+            --charcoal: #2d2d2d;
+            --off-white: #f9f7f4;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.12);
+            --radius: 8px;
+            --transition: 0.3s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--charcoal);
+            background-color: var(--off-white);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ---------- Buttons ---------- */
+        .btn-primary {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 14px 36px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 0.3px;
+            box-shadow: 0 4px 12px rgba(184, 148, 75, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(184, 148, 75, 0.45);
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 13px 34px;
+            border-radius: 50px;
+            border: 2px solid var(--white);
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 0.3px;
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--navy);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-gold {
+            display: inline-block;
+            background: transparent;
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 12px 32px;
+            border-radius: 50px;
+            border: 2px solid var(--gold);
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 0.3px;
+        }
+
+        .btn-outline-gold:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* ---------- Header / Nav ---------- */
+        .site-header {
+            background: var(--white);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 12px 0;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.7rem;
+            color: var(--navy);
+        }
+
+        .logo img {
+            height: 70px;
+            width: auto;
+            max-height: 80px;
+            display: block;
+            object-fit: contain;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .logo i {
+            color: var(--gold);
+            font-size: 1.8rem;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a {
+            color: var(--navy);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-cta {
+            background: var(--gold);
+            color: var(--white) !important;
+            padding: 8px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+
+        .nav-cta::after {
+            display: none !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold-dark) !important;
+            color: var(--white) !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .hamburger span {
+            width: 26px;
+            height: 2.5px;
+            background: var(--navy);
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        /* ---------- Hero with Video Background ---------- */
+        .hero {
+            position: relative;
+            color: var(--white);
+            padding: 80px 0 100px;
+            overflow: hidden;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Video background */
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        /* Dark overlay for readability */
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(26, 42, 58, 0.78);
+            z-index: 1;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: var(--gold-light);
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            max-width: 540px;
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .hero-stats div {
+            text-align: center;
+        }
+
+        .hero-stats .number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--gold-light);
+            display: block;
+        }
+
+        .hero-stats .label {
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image-placeholder {
+            width: 100%;
+            max-width: 480px;
+            aspect-ratio: 4/3;
+            background: url('hero-section-img.png') center/cover no-repeat;
+            border-radius: var(--radius);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* ---------- Section Titles ---------- */
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            color: #6b7a8a;
+            font-size: 1.05rem;
+            max-width: 640px;
+            margin-bottom: 40px;
+        }
+
+        .section-title span {
+            color: var(--gold);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ---------- About / Intro ---------- */
+        .about-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image-placeholder {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: url('hero-section-img.png') center/cover no-repeat;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #3d4a5a;
+        }
+
+        .about-text .badge-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .about-text .badge-list li {
+            background: var(--off-white);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--navy);
+        }
+
+        /* ---------- Practice Areas ---------- */
+        .practice-section {
+            padding: 80px 0;
+            background: var(--off-white);
+        }
+
+        .practice-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .practice-card {
+            background: var(--white);
+            padding: 36px 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-bottom: 4px solid transparent;
+        }
+
+        .practice-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-bottom-color: var(--gold);
+        }
+
+        .practice-card .icon {
+            font-size: 2.4rem;
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+
+        .practice-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .practice-card p {
+            font-size: 0.95rem;
+            color: #4d5a6a;
+            line-height: 1.6;
+        }
+
+        /* ---------- Attorneys ---------- */
+        .attorneys-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .attorneys-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .attorney-card {
+            background: var(--off-white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .attorney-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .attorney-photo {
+            width: 100%;
+            aspect-ratio: 1/1;
+            background: url('placeholder.jpg') center/cover no-repeat;
+        }
+
+        .attorney-card .info {
+            padding: 24px 20px 28px;
+        }
+
+        .attorney-card .info h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .attorney-card .info .title {
+            color: var(--gold);
+            font-weight: 500;
+            font-size: 0.9rem;
+            margin: 4px 0 12px;
+        }
+
+        .attorney-card .info p {
+            font-size: 0.92rem;
+            color: #4d5a6a;
+            line-height: 1.6;
+        }
+
+        /* ---------- Testimonials ---------- */
+        .testimonials-section {
+            padding: 80px 0;
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .testimonials-section .section-title {
+            color: var(--white);
+        }
+
+        .testimonials-section .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 28px 24px;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--gold);
+            backdrop-filter: blur(2px);
+        }
+
+        .testimonial-card .stars {
+            color: var(--gold);
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-card blockquote {
+            font-style: italic;
+            font-size: 0.98rem;
+            line-height: 1.7;
+            opacity: 0.92;
+            margin-bottom: 16px;
+        }
+
+        .testimonial-card .client {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--gold-light);
+        }
+
+        .testimonial-card .client span {
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.8rem;
+        }
+
+        /* ---------- CTA Banner ---------- */
+        .cta-banner {
+            padding: 60px 0;
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            color: var(--white);
+            text-align: center;
+        }
+
+        .cta-banner h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+        }
+
+        .cta-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 28px;
+        }
+
+        .cta-banner .btn-primary {
+            background: var(--white);
+            color: var(--navy);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .cta-banner .btn-primary:hover {
+            background: var(--off-white);
+            transform: translateY(-2px);
+        }
+
+        /* ---------- Contact ---------- */
+        .contact-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 20px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 16px;
+        }
+
+        .contact-info p {
+            color: #4d5a6a;
+            margin-bottom: 24px;
+        }
+
+        .contact-info .office {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info .office i {
+            color: var(--gold);
+            font-size: 1.3rem;
+            width: 24px;
+            margin-top: 4px;
+        }
+
+        .contact-info .office strong {
+            display: block;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .contact-info .office .addr {
+            color: #4d5a6a;
+            font-size: 0.95rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #dde2e8;
+            border-radius: var(--radius);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--off-white);
+            margin-bottom: 16px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(184, 148, 75, 0.15);
+        }
+
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .contact-form .btn-primary {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            background: var(--navy);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 40px 0 24px;
+            font-size: 0.9rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-brand .logo {
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .footer-brand .logo img {
+            height: 60px;
+            width: auto;
+        }
+
+        .footer-brand p {
+            max-width: 320px;
+            line-height: 1.7;
+        }
+
+        .footer-links h4 {
+            color: var(--white);
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            display: block;
+            margin-bottom: 8px;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.85rem;
+        }
+
+        .footer-socials a {
+            color: rgba(255, 255, 255, 0.5);
+            margin-left: 16px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .footer-socials a:hover {
+            color: var(--gold-light);
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 1024px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+            .hero-stats {
+                justify-content: center;
+            }
+            .hero-image-placeholder {
+                max-width: 100%;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background: var(--white);
+                padding: 20px 0;
+                gap: 16px;
+                border-top: 1px solid #eee;
+            }
+            .nav-links.open {
+                display: flex;
+            }
+            .hamburger {
+                display: flex;
+            }
+            .header-inner {
+                flex-wrap: wrap;
+            }
+            .hero-content h1 {
+                font-size: 2.4rem;
+            }
+            .hero {
+                padding: 60px 0 70px;
+                min-height: 500px;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-socials a {
+                margin: 0 8px;
+            }
+            .attorneys-grid {
+                grid-template-columns: 1fr;
+                max-width: 360px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .practice-grid {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .hero-stats {
+                gap: 24px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .about-image-placeholder {
+                aspect-ratio: 4/3;
+            }
+            .logo img {
+                height: 50px;
+                max-height: 60px;
+            }
+            .footer-brand .logo img {
+                height: 45px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .btn-primary,
+            .btn-secondary,
+            .btn-outline-gold {
+                width: 100%;
+                text-align: center;
+            }
+            .hero-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            .container {
+                padding: 0 16px;
+            }
+            .logo img {
+                height: 40px;
+            }
+            .footer-brand .logo img {
+                height: 38px;
+            }
+            .hero {
+                min-height: 450px;
+                padding: 40px 0 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <img src="Murphy-Jones-Logo.png" alt="Murphy Jones Law" />
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#practice">Practice Areas</a>
+                <a href="#attorneys">Attorneys</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact" class="nav-cta">Free Consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO with Video Background ========== -->
+    <section class="hero">
+        <!-- Video Background -->
+        <video class="hero-video" autoplay loop muted playsinline>
+            <source src="hero-bg-video.mp4" type="video/mp4" />
+            <!-- Fallback for browsers that don't support video -->
+            Your browser does not support the video tag.
+        </video>
+        <!-- Dark Overlay -->
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <h1>Defending Your <span>Professional License</span> &amp; Your Future</h1>
+                <p>
+                    Murphy Jones APC provides aggressive, knowledgeable legal defense for
+                    healthcare professionals and licensed individuals facing disciplinary
+                    actions, licensing issues, and civil litigation in California and Nevada.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary"><i class="fas fa-phone-alt" style="margin-right:10px;"></i>Free Consultation</a>
+                    <a href="#practice" class="btn-secondary">Our Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <span class="number">30+</span>
+                        <span class="label">Years Combined Experience</span>
+                    </div>
+                    <div>
+                        <span class="number">2</span>
+                        <span class="label">Offices — San Diego &amp; Las Vegas</span>
+                    </div>
+                    <div>
+                        <span class="number">CA &amp; NV</span>
+                        <span class="label">Licensed in Both States</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder" role="img" aria-label="Law office building"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-placeholder" role="img" aria-label="Murphy Jones Law team"></div>
+                <div class="about-text">
+                    <h2 class="section-title">A Firm Built on <span>Medicine &amp; Law</span></h2>
+                    <p>
+                        Founded in 2007 by nurse-attorney Kathleen Murphy Jones and attorney
+                        Kevin C. Murphy, our firm brings a rare combination of clinical nursing
+                        experience and aggressive legal advocacy. We understand the high stakes
+                        of professional discipline — your career, reputation, and livelihood
+                        are on the line.
+                    </p>
+                    <p>
+                        We represent nurses, physicians, pharmacists, therapists, and a wide
+                        range of licensed professionals before state boards, in administrative
+                        hearings, and in civil litigation. Our dual expertise in law and
+                        healthcare gives our clients a distinct advantage.
+                    </p>
+                    <ul class="badge-list">
+                        <li><i class="fas fa-check-circle" style="color:var(--gold);margin-right:6px;"></i> Medical Malpractice</li>
+                        <li><i class="fas fa-check-circle" style="color:var(--gold);margin-right:6px;"></i> License Defense</li>
+                        <li><i class="fas fa-check-circle" style="color:var(--gold);margin-right:6px;"></i> Personal Injury</li>
+                        <li><i class="fas fa-check-circle" style="color:var(--gold);margin-right:6px;"></i> Administrative Hearings</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRACTICE AREAS ========== -->
+    <section class="practice-section" id="practice">
+        <div class="container">
+            <h2 class="section-title text-center">Our <span>Practice Areas</span></h2>
+            <p class="section-subtitle text-center mx-auto">
+                We provide comprehensive legal services for professionals across California and Nevada.
+            </p>
+            <div class="practice-grid">
+                <div class="practice-card">
+                    <div class="icon"><i class="fas fa-gavel"></i></div>
+                    <h3>Administrative License Defense</h3>
+                    <p>Defending professionals before state boards including the California Board of Registered Nursing, Medical Board, and Nevada counterparts.</p>
+                </div>
+                <div class="practice-card">
+                    <div class="icon"><i class="fas fa-user-md"></i></div>
+                    <h3>Healthcare Professional Defense</h3>
+                    <p>Representing nurses, physicians, dentists, pharmacists, and allied health professionals in disciplinary and licensing matters.</p>
+                </div>
+                <div class="practice-card">
+                    <div class="icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3>Civil Litigation</h3>
+                    <p>Plaintiff personal injury, medical malpractice, and medical products liability actions in state and federal courts.</p>
+                </div>
+                <div class="practice-card">
+                    <div class="icon"><i class="fas fa-university"></i></div>
+                    <h3>Board &amp; Regulatory Investigations</h3>
+                    <p>Assisting professionals through peer review, National Practitioner Data Bank issues, and other regulatory investigations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ATTORNEYS ========== -->
+    <section class="attorneys-section" id="attorneys">
+        <div class="container">
+            <h2 class="section-title text-center">Meet Our <span>Attorneys</span></h2>
+            <p class="section-subtitle text-center mx-auto">
+                With decades of combined experience, our team is dedicated to protecting your career.
+            </p>
+            <div class="attorneys-grid">
+                <div class="attorney-card">
+                    <div class="attorney-photo" style="background-image:url('kathleen-1.jpg');" role="img" aria-label="Kathleen Murphy Jones"></div>
+                    <div class="info">
+                        <h3>Kathleen Murphy Jones</h3>
+                        <div class="title">Co-Founder &amp; Senior Partner</div>
+                        <p>RN, JD — over 30 years of legal experience and 12 years of clinical nursing. Specializes in medical malpractice, personal injury, and license defense.</p>
+                    </div>
+                </div>
+                <div class="attorney-card">
+                    <div class="attorney-photo" style="background-image:url('Kevin-Murphy.jpg');" role="img" aria-label="Kevin C. Murphy"></div>
+                    <div class="info">
+                        <h3>Kevin C. Murphy</h3>
+                        <div class="title">Co-Founder &amp; Managing Partner</div>
+                        <p>JD — experienced in administrative law, civil litigation, and professional license defense. Active in bar associations and healthcare law committees.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title text-center">What Our <span style="color:var(--gold-light);">Clients Say</span></h2>
+            <p class="section-subtitle text-center mx-auto" style="color:rgba(255,255,255,0.7);">
+                Real reviews from professionals we've helped protect.
+            </p>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <blockquote>
+                        “Kevin Murphy represented me in my BVNPT case. Thanks to his professionalism and dedication, we won with no citation at all. He was honest, responsive, and prepared thoroughly.”
+                    </blockquote>
+                    <div class="client">— California LVN <span>| License Defense</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <blockquote>
+                        “I couldn't be more grateful for Attorney Kevin Murphy and his team. They handled my sensitive case with professionalism, discretion, and genuine care. I felt supported throughout.”
+                    </blockquote>
+                    <div class="client">— Nevada Physician <span>| Medical Board Defense</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <blockquote>
+                        “The absolute professionalism and timely filing from a false accusation proved to be just what I needed to protect my license. Do not hesitate to retain them!”
+                    </blockquote>
+                    <div class="client">— California RN <span>| License Defense</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Your Career Is Worth Defending</h2>
+            <p>Contact us today for a confidential consultation. We're here to protect your license, your reputation, and your future.</p>
+            <a href="#contact" class="btn-primary"><i class="fas fa-phone-alt" style="margin-right:10px;"></i>Call Now: 619.684.5073</a>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title text-center">Get In <span>Touch</span></h2>
+            <p class="section-subtitle text-center mx-auto">
+                Reach out to schedule a free consultation. We serve clients throughout California and Nevada.
+            </p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3><i class="fas fa-map-pin" style="color:var(--gold);margin-right:10px;"></i> Our Offices</h3>
+                    <div class="office">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <strong>San Diego Office</strong>
+                            <div class="addr">5575 Lake Park Way, Suite 218<br />San Diego, CA 91942</div>
+                        </div>
+                    </div>
+                    <div class="office">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <strong>Las Vegas Office</strong>
+                            <div class="addr">2855 La Casita Avenue<br />Las Vegas, NV 89120</div>
+                        </div>
+                    </div>
+                    <div class="office">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone</strong>
+                            <div class="addr">619.684.5073</div>
+                        </div>
+                    </div>
+                    <div class="office">
+                        <i class="fas fa-fax"></i>
+                        <div>
+                            <strong>Fax</strong>
+                            <div class="addr">619.363.8091</div>
+                        </div>
+                    </div>
+                    <p style="margin-top:20px;font-size:0.95rem;">
+                        <i class="fas fa-clock" style="color:var(--gold);margin-right:8px;"></i>
+                        Monday – Friday: 8:00 AM – 6:00 PM (by appointment)
+                    </p>
+                </div>
+                <div>
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Full Name" required />
+                        <input type="email" placeholder="Email Address" required />
+                        <input type="tel" placeholder="Phone Number" />
+                        <textarea placeholder="Tell us about your case..." required></textarea>
+                        <button type="submit" class="btn-primary"><i class="fas fa-paper-plane" style="margin-right:10px;"></i>Send Message</button>
+                        <p style="font-size:0.8rem;color:#6b7a8a;margin-top:12px;text-align:center;">
+                            <i class="fas fa-lock" style="margin-right:6px;"></i> Your information is confidential and secure.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="Murphy-Jones-Logo.png" alt="Murphy Jones Law" />
+                    </div>
+                    <p>
+                        Protecting professionals and defending licenses in California and Nevada.
+                        Over 30 years of combined legal and medical experience.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#practice">Practice Areas</a>
+                    <a href="#attorneys">Attorneys</a>
+                    <a href="#testimonials">Testimonials</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Murphy Jones APC. All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // Mobile hamburger toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+
+        // Close nav on link click (mobile)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+            });
+        });
+
+        // Contact form submission (demo)
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for reaching out. A member of our team will contact you shortly.');
+            form.reset();
+        });
+
+        // Smooth anchor scroll (optional enhancement)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
